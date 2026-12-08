@@ -1,35 +1,82 @@
 # Portfólio do Dudukalu
 
-Portfólio pessoal de Eduardo Ferlauto Luedke, estudante do Ensino Médio no Senac e desenvolvedor júnior de HTML, CSS e JavaScript.
+Este é meu portfólio pessoal, desenvolvido para reunir um pouco sobre mim, meus conhecimentos e alguns dos projetos que já criei durante meus estudos na área de tecnologia.
 
-## O que o site apresenta
+Sou estudante do Ensino Médio no Senac e estou desenvolvendo minhas habilidades em programação, principalmente com HTML, CSS, JavaScript e PHP. A ideia deste site é apresentar meu trabalho e mostrar um pouco da minha evolução como desenvolvedor.
 
-- Apresentação pessoal, foto e tecnologias estudadas.
-- Links para GitHub e Instagram.
-- Cards clicáveis para três jogos: Quebra-Blocos, Snake SENAC e Shooter Defender.
-- Página Sobre explicando a organização do projeto com PHP no padrão MVC.
-- Página Contato com e-mail e número de telefone fictício.
+## Sobre o site
 
-## Como executar localmente
+O portfólio foi organizado em algumas páginas:
 
-O projeto utiliza PHP. Extraia a pasta `website-mvc` e execute um servidor PHP local a partir dela. Com o PHP instalado, abra o terminal nessa pasta e rode:
+- **Início:** apresentação pessoal, tecnologias que estudo e links para minhas redes.
+- **Projetos:** área com cards que levam a três jogos desenvolvidos por mim: Quebra-Blocos, Snake SENAC e Shooter Defender.
+- **Sobre:** informações sobre o projeto e sua organização utilizando PHP e o padrão MVC.
+- **Contato:** página com informações de contato para demonstração.
+
+## Tecnologias utilizadas
+
+- HTML para estruturar as páginas.
+- CSS para criar o layout e a identidade visual.
+- JavaScript para as interações e funcionalidades dos jogos.
+- PHP para organizar as páginas e controlar a navegação do site.
+
+## Como executar o projeto
+
+Para visualizar o portfólio no computador, é necessário ter o PHP instalado.
+
+1. Baixe ou clone este repositório.
+2. Abra a pasta do projeto no VS Code.
+3. Abra o terminal na pasta principal, onde está o `index.php`.
+4. Execute o comando:
 
 ```bash
 php -S localhost:8000
 ```
 
-Depois, acesse `http://localhost:8000` no navegador.
+5. Abra o navegador e acesse:
 
-> Não abra o `index.php` diretamente como arquivo: é necessário usar um servidor com PHP para processar as páginas.
+`http://localhost:8000`
 
-## Estrutura principal
+**Importante:** o `index.php` precisa ser executado por um servidor PHP. Abrir o arquivo diretamente pelo navegador não funciona corretamente.
 
-- `index.php`: ponto de entrada do site.
-- `controllers/`: recebe a página solicitada e seleciona a View.
-- `models/`: contém os dados e as descrições das páginas.
-- `views/`: contém o layout, o cabeçalho, o rodapé e o conteúdo de cada página.
-- `public/css/`: folha de estilos do portfólio.
-- `public/img/`: foto do perfil.
-- `public/projetos/`: arquivos dos jogos que são abertos pelos cards.
+## Organização dos arquivos
 
-A pasta `public/projetos/base-game/` preserva os arquivos-base de loop de jogo fornecidos no ZIP original. Ela é um material de apoio, não um jogo separado na vitrine.
+O projeto utiliza o padrão MVC (Model, View e Controller), que ajuda a separar as responsabilidades e organizar melhor o código.
+
+```text
+portfolio-dudukalu/
+│
+├── controllers/
+│   └── SiteController.php
+│
+├── models/
+│   └── Pagina.php
+│
+├── views/
+│   ├── partials/
+│   └── paginas/
+│
+├── public/
+│   ├── css/
+│   ├── img/
+│   └── projetos/
+│
+├── index.php
+└── README.md
+```
+
+Cada pasta possui uma função:
+
+- **controllers:** controla a navegação e decide qual página será exibida.
+- **models:** armazena os dados utilizados pelas páginas.
+- **views:** contém o conteúdo visual do site, incluindo cabeçalho, rodapé e páginas.
+- **public:** reúne os arquivos de estilo, imagens e jogos.
+- **index.php:** recebe a solicitação do navegador e inicia o funcionamento do site.
+
+A pasta `public/projetos/base-game/` contém arquivos-base de loop de jogo utilizados como material de apoio no desenvolvimento. Ela não representa um jogo separado na página de projetos.
+
+## Observações
+
+Os dados de contato apresentados no site são fictícios e servem apenas para demonstrar a página.
+
+Este projeto faz parte do meu aprendizado em desenvolvimento web e poderá receber novas funcionalidades, melhorias visuais e outros projetos conforme eu adquirir mais experiência.
